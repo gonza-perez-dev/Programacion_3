@@ -14,17 +14,19 @@
         //echo "el numero secreto es: ".$numeroSecreto."<br>";
         if ($numeroIntroducido == $numeroSecreto) {
             echo "Enhorabuena, acertaste el número. Has ganado!!!";
-            echo "el numero acertado es: ".$numeroSecreto;
+            echo "el numero acertado es: ". $numeroSecreto;
         } else {
         if ($oportunidades == 0) {
             echo "Lo siento, has agotado todas tus oportunidades. Has perdido";
-            echo "El número secreto es: ".$numeroSecreto;
+            echo "El número secreto es: ". $numeroSecreto;
         } else {
         if ($numeroIntroducido!=$numeroSecreto) {
             if ($numeroSecreto > $numeroIntroducido)
                 echo "El número que estoy pensando es mayor que el número que has introducido.<br>";
             else
                 echo "El número que estoy pensando es menor que el número que has introducido.<br>";
+        }
+        }
         }
     ?>
     Te quedan <?= $oportunidades-- ?> oportunidades para adivinar el número.<br>
@@ -35,10 +37,6 @@
         <input type="hidden" name="numeroSecreto" value="<?php echo($numeroSecreto); ?>">
         <input type="submit" value="Continuar">
     </form>
-    <?php
-        }
-        }
-    ?>
 </body>
 
 </html> 
