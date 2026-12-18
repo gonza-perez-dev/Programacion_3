@@ -4,16 +4,18 @@
     <head> 
 
         <meta charset = "UTF - 8">
-        <title> Ejercicio 1 </title>
+        <title> Ejercicio 2 </title>
         
     </head>
 
     <body>
 
-        <?
+        <?php
 
-            for ($i=0; $i <= 100; $i += 5) {
+            $i = 0;
+            while ($i <= 100) {
                 echo $i . "<br>";
+                $i += 5;
             }
 
         ?>
